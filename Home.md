@@ -8,3 +8,8 @@ github process
 
 
 ## git clone
+
+```command-line
+$git config --global user.name "YOUR NAME"
+$git config --global user.name "YOUR NAME"
+```
