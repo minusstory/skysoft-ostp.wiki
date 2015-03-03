@@ -1,5 +1,5 @@
 - [기본설정](1.-기본설정)
-- github precess
+- [github precess](2.-사용자#1-process)
 - git clone
 - git add
 - git commit
