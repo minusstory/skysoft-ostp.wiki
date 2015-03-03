@@ -10,7 +10,7 @@
 1.git을 설치한다. [#참고](http://rogerdudler.github.io/git-guide/index.ko.html)
 
 2.`git bash`를 실행한다 :
-![excute_git_bash](https://github.com/johwanghee-skysoft/skysoft-ostp/blob/master/images/0.excute_git_bash.jpg?raw=true)
+>![excute_git_bash](https://github.com/johwanghee-skysoft/skysoft-ostp/blob/master/images/0.excute_git_bash.jpg?raw=true)
 
 3.git global값을 넣는다 :
 >name및 email은 임의로 넣어도 되나 github의 id와 email을 권장한다.[#참고](https://help.github.com/articles/set-up-git/#connecting-over-ssh)
@@ -22,7 +22,8 @@ $ git config --global user.email "YOUR EMAIL ADDRESS"
 ## Setting up SHH
 >https를 사용해도 되지만 push시 비밀번호를 입력하는 번거러움을 피하기위해 github에 ssh-key를 등록한다. 이후 예제는 ssh-key등록을 가정하예 작정한다.[#참고](https://help.github.com/articles/generating-ssh-keys/)
 
-1.pc에 rsa-key를 생성한다. `git bash`에서 실행하며 `ssh-keygen` 커멘드 입력후 `enter`로 넘어간다 :
+1.pc에 rsa-key를 생성한다 :
+>`git bash`에서 실행하며 `ssh-keygen` 커멘드 입력 후 `enter`로 넘어간다
 ```Shell
 $ ssh-keygen -t rsa -C "your_email@example.com"
 ```
@@ -34,7 +35,7 @@ $ clip < ~/.ssh/id_rsa.pub
 ```
 
 3.github에 rsa-key를 등록한다(로그인 후 진행) :
-	![set_git_ssh](https://github.com/johwanghee-skysoft/skysoft-ostp/blob/master/images/1.set_git_ssh.jpg?raw=true)
+>![set_git_ssh](https://github.com/johwanghee-skysoft/skysoft-ostp/blob/master/images/1.set_git_ssh.jpg?raw=true)
 
 ## git clone
 
