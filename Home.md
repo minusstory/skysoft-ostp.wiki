@@ -19,7 +19,7 @@ $ git config --global user.name "YOUR NAME"
 $ git config --global user.email "YOUR EMAIL ADDRESS"
 ```
 
-## Setting up SHH
+## Setting up Shh
 >https를 사용해도 되지만 push시 비밀번호를 입력하는 번거러움을 피하기위해 github에 ssh-key를 등록한다. 이후 예제는 ssh-key등록을 가정하예 작정한다.[#참고](https://help.github.com/articles/generating-ssh-keys/)
 
 1.pc에 rsa-key를 생성한다 :
@@ -37,7 +37,7 @@ $ clip < ~/.ssh/id_rsa.pub
 3.github에 rsa-key를 등록한다(로그인 후 진행) :
 >![set_git_ssh](https://github.com/johwanghee-skysoft/skysoft-ostp/blob/master/images/1.set_git_ssh.jpg?raw=true)
 
-## git clone
+[[include:git clone]]
 
 
 ## git add
