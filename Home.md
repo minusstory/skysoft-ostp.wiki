@@ -11,10 +11,10 @@
 2. `git bash`를 실행한다.
 	![excute_git_bash](https://github.com/johwanghee-skysoft/skysoft-ostp/blob/master/images/0.excute_git_bash.jpg?raw=true)
 3. git global값을 넣는다. name및 email은 임의로 넣어도 되나 github의 id와 email을 권장한다.[#참고](https://help.github.com/articles/set-up-git/#connecting-over-ssh)
-	```
-	git config --global user.name "YOUR NAME"
-	git config --global user.email "YOUR EMAIL ADDRESS"
-	```
+	<pre>
+	<span>git config --global user.name "YOUR NAME"</span>
+	<span>git config --global user.email "YOUR EMAIL ADDRESS"</span>
+	</pre>
 
 ## Setting up SHH
 >https를 사용해도 되지만 push시 비밀번호를 입력하는 번거러움을 피하기위해 github에 ssh-key를 등록한다. 이후 예제는 ssh-key등록을 가정하예 작정한다.[#참고](https://help.github.com/articles/generating-ssh-keys/)
