@@ -1,3 +1,4 @@
+- [기본설정](1.-기본설정)
 - github precess
 - git clone
 - git add
