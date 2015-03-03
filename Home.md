@@ -11,7 +11,7 @@
 2. `git bash`를 실행한다.
 	![excute_git_bash](https://github.com/johwanghee-skysoft/skysoft-ostp/blob/master/images/0.excute_git_bash.jpg?raw=true)
 3. git global값을 넣는다. name및 email은 임의로 넣어도 되나 github의 id와 email을 권장한다.[#참고](https://help.github.com/articles/set-up-git/#connecting-over-ssh)
-```Shell
+```ShellSession
 git config --global user.name "YOUR NAME"
 git config --global user.email "YOUR EMAIL ADDRESS"
 ```
