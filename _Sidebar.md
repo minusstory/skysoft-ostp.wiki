@@ -8,4 +8,4 @@
 - git pull
 - git fatch
 - git merge
-- github full request
+- github pull request
