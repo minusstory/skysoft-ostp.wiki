@@ -1,5 +1,6 @@
 - [기본설정](1.-기본설정)
 - [github precess](2.-사용자#1-process)
+- github fork
 - git clone
 - git add
 - git commit
@@ -7,6 +8,4 @@
 - git pull
 - git fatch
 - git merge
-- github fork
 - github full request
- 
