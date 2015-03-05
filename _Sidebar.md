@@ -1,11 +1,11 @@
-- [기본설정](1.-기본설정)
-- [github precess](2.-사용자#1-process)
-- github fork
-- git clone
-- git add
-- git commit
-- git push
-- git pull
-- git fatch
-- git merge
-- github pull request
+- [Configuration](1.-Git-configuration)
+- [Workflow](2.-User-guide#1.-Workflow)
+- [github fork](2.-User-guide#2.-Github-fork)
+- [git clone](2.-User-guide#2.-Github-fork)
+- [git add](2.-User-guide#5.-Edit-File(add,-rm,-commit))
+- [git commit](2.-User-guide#5.-Edit-File(add,-rm,-commit))
+- [git push](2.-User-guide#6.-Git-push)
+- [git pull](2.-User-guide#7.-Synchronize-source(pull,-fatch,-merge))
+- [git fatch](2.-User-guide#7.-Synchronize-source(pull,-fatch,-merge))
+- [git merge](2.-User-guide#7.-Synchronize-source(pull,-fatch,-merge))
+- [github pull request]
